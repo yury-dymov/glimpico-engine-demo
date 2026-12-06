@@ -3,7 +3,9 @@
 **[Open the animated scene demo](https://yury-dymov.github.io/glimpico-engine-demo/?tool=scene)**
 
 Click **Play timed cue** to hide the prepared overlays, fade the set in, then fade
-it out. Use **Try highlights + arrows** for a combined set. Change the fade-in and
+it out. Use **Try numbered points** for ordered feedback, then **Try highlights +
+arrows** to compose all three kinds. Each focused tool changes only its own
+annotations. Change the fade-in and
 fade-out durations or easing curve under **Animation plugin** and replay. Hover or
 focus a description phrase to animate its overlay independently. Reduced motion
 uses immediate changes.
@@ -17,5 +19,5 @@ sample is an original geometric drawing, made without third-party artwork.
 Your local images and JSON stay in your browser. No image uploads, API key,
 model calls, or backend are involved.
 
-Generated from engine merge `0c108bfacc352179c90f370bd9c700759070f22d`.
+Generated from engine merge `6601abdfc44035c32601e6196fcd7c5419f3d167`.
 You can also download `index.html` and open it locally without a server.
